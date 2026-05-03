@@ -1,0 +1,33 @@
+# Environments
+.env
+
+# Logs and databases
+*.log
+*.sqlite
+sync_state.json
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Output files
+*.csv
+*.txt
+!README.txt
+
+# Executables and Archives
+*.exe
+*.zip
+*.tar.gz
+*.rar
+
+# PyInstaller folders
+build/
+dist/
+*.spec
+
+# Other unnecessary folders
+attendance_sync_deployment/
+attendance_sync_v4.1_final/
+yutrpattendancesync/
